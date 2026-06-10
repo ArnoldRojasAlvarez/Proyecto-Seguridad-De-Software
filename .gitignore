@@ -1,0 +1,6 @@
+# Configuración local de Claude Code
+.claude/
+
+# Archivos de sistema (Windows / OneDrive)
+desktop.ini
+Thumbs.db
